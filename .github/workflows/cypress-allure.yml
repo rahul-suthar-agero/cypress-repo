@@ -2,11 +2,13 @@ name: Cypress tests
 
 on:
   push:
+    branches-ignore:
+      - gh-pages
   pull_request:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   actions: read
   pull-requests: write
   checks: write
@@ -38,6 +40,21 @@ jobs:
         with:
           report-directory: "./allure-report"
           github-token: ${{ secrets.GITHUB_TOKEN }}
+          remote-href: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          # Summary table is posted by default. Sections add a collapsed comment per group.
+          sections: |
+            new
+            flaky
+            retry
+
+      - name: Publish test report
+        if: ${{ !cancelled() && hashFiles('allure-report/summary.json') != '' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository) }}
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: allure-report
+          enable_jekyll: false
 
       - name: Upload Allure report
         if: ${{ !cancelled() && hashFiles('allure-report/summary.json') != '' }}
