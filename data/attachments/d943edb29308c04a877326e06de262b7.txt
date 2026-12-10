@@ -4,8 +4,8 @@
 
 It looks like this is your first time using Cypress: [36m16.5.1[39m
 
-[33m[STARTED][39m [2m[06:06:49][22m [34m Verifying Cypress can run [90m/home/runner/.cache/Cypress/16.5.1/Cypress[39m[34m[39m
-[32m[COMPLETED][39m [2m[06:06:55][22m [34m [32mVerified Cypress![39m[34m [90m/home/runner/.cache/Cypress/16.5.1/Cypress[39m[34m[39m
+[33m[STARTED][39m [2m[06:09:42][22m [34m Verifying Cypress can run [90m/home/runner/.cache/Cypress/16.5.1/Cypress[39m[34m[39m
+[32m[COMPLETED][39m [2m[06:09:45][22m [34m [32mVerified Cypress![39m[34m [90m/home/runner/.cache/Cypress/16.5.1/Cypress[39m[34m[39m
 
 Opening Cypress...
 
@@ -43,7 +43,7 @@ Opening Cypress...
     [32m  ✓[0m[90m can delete all completed tasks[0m
 
 
-[92m [0m[32m 6 passing[0m[90m (2s)[0m
+[92m [0m[32m 6 passing[0m[90m (3s)[0m
 
 
 [32m  ([4m[1mResults[22m[24m)[39m
