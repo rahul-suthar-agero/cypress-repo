@@ -9,7 +9,6 @@ export default {
     },
   },
   e2e: {
-    specPattern: "cypress/e2e/**/*todo*.cy.js",
     setupNodeEvents(on, config) {
       allureCypress(on, config, {
         resultsDir: "allure-results",
