@@ -1,0 +1,30 @@
+{
+  "name": "cypress-repo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rahul-suthar-agero/cypress-repo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/rahul-suthar-agero/cypress-repo/issues"
+  },
+  "homepage": "https://github.com/rahul-suthar-agero/cypress-repo#readme",
+  "dependencies": {
+    "cypress": "^16.5.1"
+  },
+  "devDependencies": {
+    "allure": "^3.34.1",
+    "allure-cypress": "^3.16.0",
+    "cypress-multi-reporters": "^2.1.0",
+    "mocha-junit-reporter": "^2.2.1"
+  }
+}
